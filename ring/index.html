@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>The Ring App: A Companion to Wagner's Ring Cycle</title>
-  <meta name="description" content="An iOS app for appreciating Richard Wagner's Der Ring des Nibelungen. Synced libretto in German and English, over 130 leitmotifs, synopses, and an art gallery." />
+  <meta name="description" content="An app for iPhone, iPad, and Mac for appreciating Richard Wagner's Der Ring des Nibelungen. Synced libretto in German and English, over 100 leitmotifs, synopses, and Arthur Rackham's illustrations." />
 
   <link rel="icon" href="favicon.ico" sizes="32x32" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
@@ -14,7 +14,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="The Ring App" />
-  <meta property="og:description" content="A listening and reading companion for Wagner's Ring Cycle. Synced libretto, 130+ leitmotifs, synopses, and an art gallery." />
+  <meta property="og:description" content="A listening and reading companion for Wagner's Ring Cycle. Synced libretto, 100+ leitmotifs, synopses, and Rackham's illustrations." />
   <meta property="og:image" content="https://www.luminousdesigns.tech/ring/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -28,38 +28,22 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
   <main>
     <!-- HERO -->
     <section class="hero">
       <div class="hero__ring" aria-hidden="true">
         <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <radialGradient id="goldGrad" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#f5d889" stop-opacity="0" />
-              <stop offset="60%" stop-color="#c9a961" stop-opacity="0.6" />
-              <stop offset="100%" stop-color="#7a5d2a" stop-opacity="0.9" />
-            </radialGradient>
-            <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#f5d889" />
-              <stop offset="50%" stop-color="#c9a961" />
-              <stop offset="100%" stop-color="#7a5d2a" />
-            </linearGradient>
-          </defs>
-          <circle cx="300" cy="300" r="280" fill="none" stroke="url(#ringStroke)" stroke-width="2" opacity="0.9"/>
-          <circle cx="300" cy="300" r="260" fill="none" stroke="url(#ringStroke)" stroke-width="0.6" opacity="0.6"/>
-          <circle cx="300" cy="300" r="220" fill="none" stroke="url(#ringStroke)" stroke-width="0.4" opacity="0.4"/>
-          <circle cx="300" cy="300" r="296" fill="url(#goldGrad)" opacity="0.18"/>
+          <circle cx="300" cy="300" r="280" fill="none" stroke="#c9a961" stroke-width="2" opacity="0.9"/>
+          <circle cx="300" cy="300" r="260" fill="none" stroke="#c9a961" stroke-width="0.6" opacity="0.6"/>
+          <circle cx="300" cy="300" r="220" fill="none" stroke="#c9a961" stroke-width="0.4" opacity="0.4"/>
         </svg>
       </div>
 
       <div class="hero__content">
-        <p class="hero__eyebrow"></p>
         <h1 class="hero__title">
           <span class="hero__der">The</span>
           <span class="hero__ringword">Ring</span>
@@ -68,32 +52,47 @@
         <p class="hero__lede">
           A listening and reading companion for Richard Wagner's four-opera cycle.
         </p>
-        <div class="hero__meta">
-          <span>
-        <a href="https://apps.apple.com/us/app/the-ring-app-explore-wagner/id6763790884"><img src="../appstore.svg" /></a>
-        </span>
-          <span>iPhone, iPad</span>
-          <span class="dot" aria-hidden="true"></span>
-          <span>Requires Apple Music</span>
-        </div>
+        <a class="hero__store" href="https://apps.apple.com/us/app/the-wagner-ring-cycle-app/id6763790884"><img src="../appstore.svg" alt="Download on the App Store" /></a>
+        <p class="hero__facts">
+          For iPhone, iPad, and Mac. Free to download, with Das Rheingold Scene&nbsp;1 free to play;
+          buy one opera or the whole cycle, with Family Sharing.
+        </p>
+        <p class="hero__facts">
+          The app plays recordings from your Apple Music subscription (required).
+        </p>
       </div>
 
       <ol class="hero__cycle" aria-label="The four operas of the cycle">
-        <li><span class="cycle__num">I.</span><span class="cycle__name">Das Rheingold</span><span class="cycle__sub">Vorabend</span></li>
-        <li><span class="cycle__num">II.</span><span class="cycle__name">Die Walküre</span><span class="cycle__sub">Erster Tag</span></li>
-        <li><span class="cycle__num">III.</span><span class="cycle__name">Siegfried</span><span class="cycle__sub">Zweiter Tag</span></li>
-        <li><span class="cycle__num">IV.</span><span class="cycle__name">Götterdämmerung</span><span class="cycle__sub">Dritter Tag</span></li>
+        <li><span class="cycle__num">I.</span><span class="cycle__name">Das Rheingold</span></li>
+        <li><span class="cycle__num">II.</span><span class="cycle__name">Die Walküre</span></li>
+        <li><span class="cycle__num">III.</span><span class="cycle__name">Siegfried</span></li>
+        <li><span class="cycle__num">IV.</span><span class="cycle__name">Götterdämmerung</span></li>
       </ol>
     </section>
 
     <!-- SCREENSHOTS -->
     <section class="movement">
       <div class="shots">
-        <img src="01_iphone_libretto.png" width="620" height="1287" loading="lazy" decoding="async" alt="The libretto in German and English, in sync with the music, above the piano score." />
-        <img src="02_iphone_outline.png" width="620" height="1287" loading="lazy" decoding="async" alt="The outline of the cycle, listing each opera, act, and scene." />
-        <img src="03_iphone_motifs.png" width="620" height="1287" loading="lazy" decoding="async" alt="The leitmotif browser, listing motifs by number of occurrences." />
-        <img src="04_iphone_motif.png" width="620" height="1287" loading="lazy" decoding="async" alt="A single leitmotif: its Motif Sketches from Burghold, then every occurrence in the opera." />
-        <img src="06_iphone_settings.png" width="620" height="1287" loading="lazy" decoding="async" alt="Settings, with the recording picker and libretto typography controls." />
+        <figure>
+          <img src="01_iphone_libretto.png" width="600" height="1243" loading="lazy" decoding="async" alt="The libretto in German and English, in sync with the music, above the piano score." />
+          <figcaption>The libretto, in sync with the music and score</figcaption>
+        </figure>
+        <figure>
+          <img src="02_iphone_outline.png" width="600" height="1243" loading="lazy" decoding="async" alt="The outline of the cycle, listing each opera, act, and scene." />
+          <figcaption>Navigate the cycle with the outline</figcaption>
+        </figure>
+        <figure>
+          <img src="03_iphone_motifs.png" width="600" height="1243" loading="lazy" decoding="async" alt="The leitmotif browser, listing motifs by number of occurrences." />
+          <figcaption>An index of leitmotifs</figcaption>
+        </figure>
+        <figure>
+          <img src="04_iphone_motif.png" width="600" height="1243" loading="lazy" decoding="async" alt="A single leitmotif: its Motif Sketches from Burghold, then every occurrence in the opera." />
+          <figcaption>See and audition every motif instance, or study the notated sketches</figcaption>
+        </figure>
+        <figure>
+          <img src="06_iphone_settings.png" width="600" height="1243" loading="lazy" decoding="async" alt="Settings, with the recording picker and libretto typography controls." />
+          <figcaption>Choose a recording</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -105,43 +104,36 @@
 
       <div class="features">
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>Libretto, in two languages</h3>
           <p>The full German libretto alongside an English translation by Margaret Armour, aligned to the score so the text moves with the music.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>100+ leitmotifs</h3>
           <p>Wagner's recurring musical figures: the Ring, the Sword, the Spear, visualized within the libretto, and browsable on their own as a thematic atlas.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>Synced to the recording</h3>
           <p>Follow along to understand the drama. Tap a line to immediately start listening from a new moment.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>Search &amp; history</h3>
           <p>Find a phrase in either language and step through every occurrence. A back button lets you get back to listening.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>Synopses &amp; scholarship</h3>
-          <p>Plot summaries, character lists, and discussion of the music and its making. Provided by Wikipedia, no browser detour required. (Requires live internet connection.)</p>
+          <p>Plot summaries, character lists, and discussion of the music and its making, from Wikipedia. Needs an internet connection.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
-          <h3>An art gallery</h3>
-          <p>A century of paintings, set designs, and engravings of the cycle, Rackham, Burne-Jones, Fantin-Latour and the rest, collected for unhurried viewing.</p>
+          <h3>Rackham's illustrations</h3>
+          <p>Arthur Rackham's 64 colour plates from the 1910 Armour translation, placed at their moments in the libretto.</p>
         </article>
 
         <article class="feature">
-          <div class="feature__rule"></div>
           <h3>Piano score</h3>
           <p>See a digital score of a piano reduction by Richard Kleinmichel of the entire opera, synced with the music.</p>
         </article>
@@ -155,168 +147,50 @@
       </header>
 
       <div class="recording">
-        <div class="recording__plate" aria-hidden="true">
-          <div class="recording__inner">
-            <span class="recording__year">1958&ndash;65</span>
-            <span class="recording__label">Decca</span>
-          </div>
-        </div>
-        <div class="recording__text">
-          <h3>Solti &middot; Vienna Philharmonic</h3>
-          <p>
-            Sir Georg Solti's landmark studio cycle, the recording John Culshaw built over seven years
-            at the Sofiensaal concert hall.
-          </p>
-          <p class="recording__wiki"><a href="https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen_(Georg_Solti_recording)">On Wikipedia <span aria-hidden="true">&#8599;</span></a></p>
-        </div>
+        <h3>Solti &middot; Vienna Philharmonic <span class="recording__year">1958&ndash;65</span></h3>
+        <p>
+          Sir Georg Solti's landmark studio cycle, the recording John Culshaw built over seven years
+          at the Sofiensaal concert hall.
+          <a href="https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen_(Georg_Solti_recording)">On Wikipedia</a>
+        </p>
       </div>
 
-      <div class="discography__divider" role="presentation"><span>More recordings</span></div>
+      <h3 class="discography__title">Other recordings</h3>
 
-      <ul class="discography">
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Krauss <span class="disc-card__year">1953</span></h3>
-          <ul class="disc-card__facts">
-            <li>Bayreuth Festival Orchestra</li>
-            <li>Festspielhaus &middot; live (mono)</li>
-            <li class="disc-card__label">Orfeo</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Karajan <span class="disc-card__year">1966&ndash;70</span></h3>
-          <ul class="disc-card__facts">
-            <li>Berlin Philharmonic</li>
-            <li>Studio, Berlin</li>
-            <li class="disc-card__label">Deutsche Grammophon</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">B&ouml;hm <span class="disc-card__year">1966&ndash;67</span></h3>
-          <ul class="disc-card__facts">
-            <li>Bayreuth Festival Orchestra</li>
-            <li>Festspielhaus &middot; live</li>
-            <li class="disc-card__label">Philips</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Swarowsky <span class="disc-card__year">1968</span></h3>
-          <ul class="disc-card__facts">
-            <li>&ldquo;Gro&szlig;es Symphonieorchester&rdquo; (anonymous ensemble)</li>
-            <li>Studio, Nuremberg</li>
-            <li class="disc-card__label">Westminster Gold / Profil</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Boulez <span class="disc-card__year">1979&ndash;80</span></h3>
-          <ul class="disc-card__facts">
-            <li>Bayreuth Festival Orchestra</li>
-            <li>Ch&eacute;reau centenary &middot; live</li>
-            <li class="disc-card__label">Philips</li>
-          </ul>
-          <a class="disc-card__wiki" href="https://en.wikipedia.org/wiki/Jahrhundertring">On Wikipedia <span aria-hidden="true">&#8599;</span></a>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Janowski <span class="disc-card__year">1980&ndash;83</span></h3>
-          <ul class="disc-card__facts">
-            <li>Staatskapelle Dresden</li>
-            <li>Studio, Dresden &middot; first digital Ring</li>
-            <li class="disc-card__label">Eurodisc</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Levine <span class="disc-card__year">1987&ndash;89</span></h3>
-          <ul class="disc-card__facts">
-            <li>Metropolitan Opera Orchestra</li>
-            <li>Studio, New York</li>
-            <li class="disc-card__label">Deutsche Grammophon</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Haitink <span class="disc-card__year">1988&ndash;91</span></h3>
-          <ul class="disc-card__facts">
-            <li>Bavarian Radio Symphony Orchestra</li>
-            <li>Studio, Munich</li>
-            <li class="disc-card__label">EMI</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Neuhold <span class="disc-card__year">1993&ndash;95</span></h3>
-          <ul class="disc-card__facts">
-            <li>Badische Staatskapelle</li>
-            <li>Staatstheater Karlsruhe &middot; live</li>
-            <li class="disc-card__label">Bella Musica (reissued Brilliant Classics)</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Weigle <span class="disc-card__year">2010&ndash;12</span></h3>
-          <ul class="disc-card__facts">
-            <li>Frankfurter Opern- und Museumsorchester</li>
-            <li>Oper Frankfurt &middot; live</li>
-            <li class="disc-card__label">Oehms Classics</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Thielemann <span class="disc-card__year">2011</span></h3>
-          <ul class="disc-card__facts">
-            <li>Orchester der Wiener Staatsoper</li>
-            <li>Wiener Staatsoper &middot; live</li>
-            <li class="disc-card__label">Deutsche Grammophon</li>
-          </ul>
-        </li>
-
-        <li class="disc-card">
-          <div class="disc-card__rule" aria-hidden="true"></div>
-          <h3 class="disc-card__name">Luisi <span class="disc-card__year">2026</span></h3>
-          <ul class="disc-card__facts">
-            <li>Dallas Symphony Orchestra</li>
-            <li class="disc-card__label">Delos</li>
-          </ul>
-        </li>
-      </ul>
+      <div class="discography" role="region" aria-labelledby="discography-caption" tabindex="0">
+        <table>
+          <caption id="discography-caption" class="visually-hidden">Other recordings</caption>
+          <thead>
+            <tr><th scope="col">Conductor</th><th scope="col">Year</th><th scope="col">Orchestra</th><th scope="col">Venue</th><th scope="col">Label</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Krauss</th><td>1953</td><td>Bayreuth Festival Orchestra</td><td>Festspielhaus, live (mono)</td><td>Orfeo</td></tr>
+            <tr><th scope="row">Karajan</th><td>1966&ndash;70</td><td>Berlin Philharmonic</td><td>Studio, Berlin</td><td>Deutsche Grammophon</td></tr>
+            <tr><th scope="row">B&ouml;hm</th><td>1966&ndash;67</td><td>Bayreuth Festival Orchestra</td><td>Festspielhaus, live</td><td>Philips</td></tr>
+            <tr><th scope="row">Swarowsky</th><td>1968</td><td>&ldquo;Gro&szlig;es Symphonieorchester&rdquo; (anonymous ensemble)</td><td>Studio, Nuremberg</td><td>Westminster Gold / Profil</td></tr>
+            <tr><th scope="row">Boulez</th><td>1979&ndash;80</td><td>Bayreuth Festival Orchestra</td><td><a href="https://en.wikipedia.org/wiki/Jahrhundertring">Ch&eacute;reau centenary</a>, live</td><td>Philips</td></tr>
+            <tr><th scope="row">Janowski</th><td>1980&ndash;83</td><td>Staatskapelle Dresden</td><td>Studio, Dresden; first digital Ring</td><td>Eurodisc</td></tr>
+            <tr><th scope="row">Levine</th><td>1987&ndash;89</td><td>Metropolitan Opera Orchestra</td><td>Studio, New York</td><td>Deutsche Grammophon</td></tr>
+            <tr><th scope="row">Haitink</th><td>1988&ndash;91</td><td>Bavarian Radio Symphony Orchestra</td><td>Studio, Munich</td><td>EMI</td></tr>
+            <tr><th scope="row">Neuhold</th><td>1993&ndash;95</td><td>Badische Staatskapelle</td><td>Staatstheater Karlsruhe, live</td><td>Bella Musica (reissued Brilliant Classics)</td></tr>
+            <tr><th scope="row">Weigle</th><td>2010&ndash;12</td><td>Frankfurter Opern- und Museumsorchester</td><td>Oper Frankfurt, live</td><td>Oehms Classics</td></tr>
+            <tr><th scope="row">Thielemann</th><td>2011</td><td>Orchester der Wiener Staatsoper</td><td>Wiener Staatsoper, live</td><td>Deutsche Grammophon</td></tr>
+            <tr><th scope="row">Luisi</th><td>2026</td><td>Dallas Symphony Orchestra</td><td></td><td>Delos</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!-- MOTIF SKETCHES -->
     <section class="movement" id="motif-sketches">
       <header class="movement__head">
-        <h2 class="movement__title">Motif Sketches (version 1.5+)</h2>
+        <h2 class="movement__title">Motif Sketches</h2>
       </header>
       <p class="prose">
-        Julius Burghold's 1897 guide to the Ring gave each leitmotif as a short musical example, gathered into eight parts: 
+        Julius Burghold's 1897 guide to the Ring gave each leitmotif as a short musical example, gathered into eight parts:
         one each for Das Rheingold and Die Walküre, and three each for Siegfried and Götterdämmerung.
-        We encoded his examples as MusicXML, and the app displays and plays them. 
+        We encoded his examples as MusicXML, and the app displays and plays them.
         <a href="sketches.html">You can see and hear all of them here</a>.
-      </p>
-    </section>
-
-    <!-- REQUIREMENT -->
-    <section class="movement" id="apple-music">
-      <header class="movement__head">
-        <h2 class="movement__title">Apple Music required</h2>
-      </header>
-      <p class="prose">
-        The app does not ship with audio. It plays the cycle from your Apple Music subscription, which keeps the experience
-        legal, lossless, and in your pocket. An active subscription is required.
       </p>
     </section>
 
@@ -325,13 +199,13 @@
         <h2 class="movement__title">Inspired by The Ring Disc</h2>
       </header>
       <div class="ringdisc">
-      <p class="prose">
-        The 1997 "The Ring Disc" gathered the Solti recording, the libretto, leitmotifs, and commentary into a cohesive software product delivered on CD-ROM. We are following in their footsteps.
+        <p class="prose">
+          The 1997 "The Ring Disc" gathered the Solti recording, the libretto, leitmotifs, and commentary into a cohesive software product delivered on CD-ROM. We are following in their footsteps.
+        </p>
         <div class="ringdisc__images">
           <img src="ringdisc.jpg" alt="The Ring Disc CD-ROM packaging" />
           <img src="ringdiscui.png" width="400" alt="Screenshot of The Ring Disc interface" />
         </div>
-      </p>
       </div>
     </section>
   </main>
